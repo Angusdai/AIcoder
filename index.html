@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>刮刮乐</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎉 刮刮乐小游戏</h1>
+    <p class="rule">规则：每次刮奖花费 <strong>10 元</strong>，出现 3 个相同数字即可获得对应金额。</p>
+
+    <section class="stats">
+      <div class="card">
+        <span>当前资金池</span>
+        <strong id="balance">100</strong>
+      </div>
+      <div class="card">
+        <span>本次结果</span>
+        <strong id="resultText">未开奖</strong>
+      </div>
+    </section>
+
+    <section class="scratch-board" id="board" aria-label="开奖号码">
+      <div class="slot" id="slot1">?</div>
+      <div class="slot" id="slot2">?</div>
+      <div class="slot" id="slot3">?</div>
+    </section>
+
+    <button id="playBtn" class="play-btn">花 10 元刮一次</button>
+
+    <section class="history">
+      <h2>中奖记录</h2>
+      <ul id="historyList">
+        <li>暂无中奖记录</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
